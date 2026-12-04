@@ -597,6 +597,8 @@ Die Ausbildung der Ausbilder (<a href="{{ '/AEVO/' | relative_url }}"> AdA</a>).
 <ul>
 <li><a href="{{ '/azure/' | relative_url }}">Microsoft Azure AI Essentials
 Professional Certificate</a>. </li>
+<li><a href="{{ '/communication/' | relative_url }}">Amplify Your Communication Skills
+with Generative AI</a>. </li>
 <li><a href="{{ '/ethik/' | relative_url }}">Ethik im Zeitalter generativer KI</a>. </li>
 <li><a href="{{ '/genai/' | relative_url }}">Generative AI: The Evolution of
 Thoughtful Online Search</a>. </li>
