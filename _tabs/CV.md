@@ -595,6 +595,7 @@ Die Ausbildung der Ausbilder (<a href="{{ '/AEVO/' | relative_url }}"> AdA</a>).
 <details>
 <summary><i class="fa-brands fa-connectdevelop"></i> Künstliche Intelligenz</summary>
 <ul>
+<li><a href="{{ '/anthropic/' | relative_url }}">Anthropic</a>. </li>
 <li><a href="{{ '/azure/' | relative_url }}">Microsoft Azure AI Essentials
 Professional Certificate</a>. </li>
 <li><a href="{{ '/communication/' | relative_url }}">Amplify Your Communication Skills
