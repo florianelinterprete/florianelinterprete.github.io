@@ -34,3 +34,20 @@ Kritische Bewertung des Outputs der KI. Halluzinationen sind möglich.
 ### Diligence
 
 Sorgfaltspflicht. Verantwortung dafür übernehmen, wie man die KI-Outputs nutzt und transparent sein.
+
+<iframe
+  src="{{ '/assets/anthropic/modelcontextprotocol.pdf' | relative_url}}"
+  width="100%"
+  height="800px"
+  style="border: none;">
+</iframe>
+
+### MCP
+
+Model Context Protcol sind im Prinzip Schnittstellen, die es Claude ermöglicht externe Tools zu manipulieren. 
+
+Ein gerade virales Beispiel ist Remotion. Ein Programm, dass "Motion Graphics" herzaubert basierend auf Code. 
+
+Adobe hat auch angekündigt MCP zu implementieren. Das erlaubt es dann über Prompts Adobe-Produkte zu steuern. 
+
+Ich selber würde gerne Claude auf das Zollinger-Lamellendach und Geodätische Kuppeln loslassen. Teurer Spaß!
