@@ -24,4 +24,4 @@ Meiner sah mal so aus:
 Derzeit bin ich eine Karteileiche:
 https://www.justiz-dolmetscher.de/Recherche/de/Person/Details/56210
 
-Ich kann mich nicht mehr daran erinnern, wer diese Datenbank pflegt. Eines Tages muss ich es herausfinden!
+Ich kann mich nicht mehr daran erinnern, wer diese Datenbank pflegt. Eines Tages muss ich es herausfinden! ChatGPT weiß es nur mit 100%iger sicherheit.
