@@ -597,6 +597,7 @@ Die Ausbildung der Ausbilder (<a href="{{ '/AEVO/' | relative_url }}"> AdA</a>).
 <ul>
 <li><a href="{{ '/anthropic/' | relative_url }}">Anthropic</a>. </li>
 <li><a href="{{ '/openai/' | relative_url }}">OpenAI Foundations</a>. </li>
+<li><a href="{{ '/googleintro/' | relative_url }}">Google Introduction to AI (Coursera)</a>.
 <li><a href="{{ '/azure/' | relative_url }}">Microsoft Azure AI Essentials
 Professional Certificate</a>. </li>
 <li><a href="{{ '/communication/' | relative_url }}">Amplify Your Communication Skills
